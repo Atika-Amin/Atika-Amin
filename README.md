@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://github.com/Atika-Amin">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=C2410C&center=true&vCenter=true&width=600&lines=IoT+%2B+Software+Developer+%F0%9F%94%8C%F0%9F%92%BB;I+make+ESP32s+talk+to+the+cloud+%E2%98%81%EF%B8%8F;CSE+%40+United+International+University;CGPA+3.98+%7C+Undergraduate+TA+%F0%9F%8E%93" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=C2410C&center=true&vCenter=true&width=600&lines=IoT+%2B+Software+Developer+%F0%9F%94%8C%F0%9F%92%BB;I+make+ESP32s+talk+to+the+cloud+%E2%98%81%EF%B8%8F;CSE+%40+United+International+University;Undergraduate+TA+%F0%9F%8E%93" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CGPA-3.98%2F4.00-C2410C?style=flat-square" />
+  
   <img src="https://img.shields.io/badge/UTA-CSE%20Dept%2C%20UIU-1D2A44?style=flat-square" />
   <img src="https://img.shields.io/badge/NASA%20Space%20Apps-Global%20Nominee%202025-0B3D91?style=flat-square" />
   <img src="https://img.shields.io/badge/BCOLBD%202026-Honorable%20Mention-2E7D32?style=flat-square" />
